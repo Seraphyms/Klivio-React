@@ -1,11 +1,11 @@
-function MyArticle({name, person, text,colorprix = "",backgroundcolor="", img, descimg, star}){
+export default function MyArticle({name, person, text,colorprix = "",backgroundcolor="", img, descimg, star}){
     let descnote = "note de 5/5";
-    if(star == "Icons/4S-Note.png"){
+    if(star == "'./assets/Icons/Stars4.png'"){
         descnote = "note de 4/5";
     };
 
     return(
-        <article className={backgroundcolor} >
+        <article>
                 <div className="imgContainer ">
                     <img src={img} alt={descimg}/>
                     <div className={`prix ${colorprix}`}>

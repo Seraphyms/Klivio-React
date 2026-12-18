@@ -1,10 +1,13 @@
 {
   "name": "klivio-react",
   "version": "1.0.0",
+  "type": "module",
   "description": "Projet 1.3 - Webacadémie : Site statique HTML CSS avec framework React.js",
-  "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+  "test": "echo \"Error: no test specified\" && exit 1"
   },
   "repository": {
     "type": "git",
@@ -24,10 +27,5 @@
   "devDependencies": {
     "@vitejs/plugin-react": "^6.3.1",
     "vite": "^8.4.4"
-  },
-  "scripts": {
-  "dev": "vite",
-  "build": "vite build",
-  "preview": "vite preview"
-}
+  }
 }

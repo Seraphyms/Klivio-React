@@ -5,7 +5,7 @@ html{
     scrollbar-gutter: stable;
 }
 
-body{
+body, #root{
     padding: 0;
     margin: 0;
     font-family:Montserrat;
@@ -13,6 +13,9 @@ body{
     color:#3e3b45;
 }
 
+#root{
+    display: block;
+}
 
 
 /*Nav !*/
@@ -161,7 +164,7 @@ nav:has(#toggle:checked) #navburgur{
 /*Headerrr*/
 header{
     position:relative;
-    background-image: url(bg-header.png);
+    background-image: url(./assets/Images/header.jpg);
     background-position: center;
     background-repeat:no-repeat;
     background-size: cover;
@@ -183,7 +186,7 @@ header::before{
     position: absolute;
     inset:0;
     z-index:1;
-    background: linear-gradient(94.01deg, rgb(192, 160, 216, 0.8) 3.11%, rgb(132, 108, 153, 0.8) 98.45%);
+    background: linear-gradient(94.01deg, rgb(192, 160, 216, 0.6) 3.11%, rgb(132, 108, 153, 0.6) 98.45%);
 }
 
 header h1{
@@ -384,7 +387,7 @@ article{
 
 /*aventages! + creer form*/
 .info{
-    background-color: #F5F5F5;
+    background-color: #e9d7ec;
     box-sizing:border-box;
     display: flex;
     flex-wrap: wrap;
@@ -469,7 +472,7 @@ article{
     width: 50vw;
     box-sizing: border-box;
     padding: 4%;
-    background-color: #F5F5F5;
+    background-color: #e9d7ec;
 }
 
 #textPropo h2{
@@ -970,7 +973,7 @@ svg{
     color:white;
 }
 
-.texteFoncé{
+.texteFonce{
     color:#3e3b45
 }
 
