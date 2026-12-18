@@ -1,0 +1,986 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+/*Base*/
+html{
+    scrollbar-gutter: stable;
+}
+
+body{
+    padding: 0;
+    margin: 0;
+    font-family:Montserrat;
+    overflow-x: hidden;
+    color:#152237;
+}
+
+
+
+/*Nav !*/
+nav{
+    position: relative;
+    width: 100vw;
+    height: 52px;
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    padding-top: 1.2vw;
+    padding-bottom: 1.2vw;
+    color: white;
+}
+
+#logoFenetre{
+    justify-self: start;
+    margin-left: 4.7vw;
+    width: 22vw;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#logoFenetre img{
+    height: clamp(30px,5vw,40px);
+    margin-left: 10px;
+    cursor: pointer;
+
+}
+
+#logoFenetre a{
+    font-size: 1.05em;
+    font-weight: 500;
+}
+
+nav form{
+    position: relative;
+    display: flex;
+    align-items: center;
+    width: 28.5vw;
+    place-self: center
+}
+
+nav input{
+    width: 100%;
+    box-sizing: border-box;
+    padding: 0 5px 0 18px;
+    height: 40px;
+    border: solid 1px white;
+    border-radius: 8px;
+    
+}
+
+nav input::placeholder{
+    color: #ffffff;
+    font-size:larger;
+    font-weight: 450;
+    font-family:Montserrat;
+}
+
+nav form img{
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    height: 20px;
+}
+
+#buttons{
+    justify-self: end;
+    display:flex;
+    flex-wrap: wrap;
+    align-items: self-end;
+    padding-right: 6vw;
+    gap: 2vw;
+}
+
+#navburgur{
+    display: flex;
+    position: absolute;
+    top: 115%;
+    right: 6%;
+    width: 150px;
+    padding: 10px;
+    flex-direction: column;
+    align-items:center;
+    background-color:#152237;
+    border: solid 2px #ffffff;
+    border-radius: 8px;
+    z-index: 10;
+    transform: scale(0);
+    transition: all 0.1s ease-in-out;
+
+
+}
+
+#navburgur a{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap:5px;
+    padding: 12px 16px;
+    font-size: larger;
+    color: white;
+    text-decoration: none;
+}
+
+#navburgur a img{
+    height: 24px;
+    width: 24px;
+}
+
+nav:has(#toggle:checked) #navburgur{
+    display: flex;
+    transform: scale(1);
+
+}
+
+#burburgur{
+    display: none;
+    position: relative;
+    width: 60px;
+    height: 60px;
+} 
+
+#burburgur label, #burburgur label img{
+    width: 100%;
+    height: 100%;
+    display: block;
+    transform: scale(1.3);
+}
+
+#toggle{
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    cursor: pointer;
+    opacity: 0%;
+    z-index: 4;
+}
+
+/*Headerrr*/
+header{
+    position:relative;
+    background-image: url(bg-header.png);
+    background-position: center;
+    background-repeat:no-repeat;
+    background-size: cover;
+    box-sizing: border-box;
+    width:100%;
+    margin:0;
+    display:flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    flex-direction: column;
+    z-index:0;
+    padding:10%;
+}
+
+header::before{
+    content:"";
+    position: absolute;
+    inset:0;
+    z-index:1;
+    background: linear-gradient(94.01deg, rgba(68, 221, 138, 0.8) 3.11%, rgba(21, 183, 226, 0.8) 98.45%);
+}
+
+header h1{
+    margin:0;
+    z-index: 1;
+    font-size:clamp(35px,3vw, 56px);
+    font-weight: 800;
+    color: #152237;
+}
+
+header p{
+    margin-top: 5px;
+    z-index: 1;
+    font-size: clamp(22px,3vw, 22px);
+    font-weight: 500;
+
+}
+
+header button{
+    z-index: 1;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+
+
+
+/*Formations + populaire*/  
+.form{
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    max-width: 100vw;
+    padding: 0 100px;
+}
+
+.form h2{
+    font-weight: 800;
+    font-size: 40px;
+    padding: 25px 0px;
+}
+
+.form button{
+    width: 250px;
+    margin: auto;
+    margin-top: 2vh;
+    margin-bottom: 6vh;
+}
+
+.cardContainer{
+    
+    display:flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    color: #152237;
+    margin: 0;
+}
+
+article{
+    display: block;
+    width: 350px;
+    margin: 20px;
+}
+
+.textContainer{
+    display: flex;
+    flex-direction: column;
+    gap: 1.2vh;
+}
+
+.textContainer h3{
+    font-size: 28px;
+    margin: 0;
+    margin-top: 24px;
+        cursor: pointer;
+}
+
+.textContainer p{
+    margin: 0;
+    font-size: 1.1em;
+
+}
+
+.textContainer img, .note{ 
+    height: 20px;
+    width:min-content;
+    margin: 0;
+    padding: 0;
+}
+
+/*img*/
+.imgContainer{
+    position: relative;
+}
+
+.imgContainer img{  justify-content: center;
+    width: 18vw;
+    min-width: 350px;
+} 
+
+/*étiquette prix*/
+.prix{
+    position: absolute;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50px;
+    padding: 4px 15px 4px 15px;
+    color: white;
+    bottom: -8%;
+    right: 5%;
+    background-color: #152237;
+    box-shadow: 5px 5px 5px #1522372b;
+}
+.prix p:nth-child(1){
+    font-size: 20px;
+    font-weight: 650;
+    padding: 0;
+    margin: 0;
+}
+.prix p:nth-child(2){
+    font-size: 15px;
+    font-weight: 400;
+    padding: 0;
+    margin:0;
+    margin-left: 5px;
+}
+
+/*+ recente */
+#Recent .prix{
+    background-color: white;
+    box-shadow: 5px 5px 5px #00000031;
+    color: #152237;
+}
+
+
+
+
+
+
+/*avisssss!*/
+#avis{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    box-sizing: border-box;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 6vh;
+
+}
+
+#avis h2{
+    font-size: clamp(35px,6vw,48px);
+    font-weight: 900;
+    padding:20px 0px;
+}
+
+.cardContain{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: center;
+    gap: 35px;
+}
+
+
+.card{
+    display: flex;
+    flex-direction: column;
+    width: clamp(20px,90vw,720px);
+    gap: 1vh;
+}
+
+.card h3{
+    margin:0;
+    font-weight: 700;
+    font-size: 28px;
+
+}
+
+.card p{
+    margin-top:10px;
+    line-height:30px;
+    font-weight: 400;
+    max-width: 90vw;
+
+}
+
+.pdp{
+    height:140px;
+    width: 140px;
+    border-radius: 999px;
+}
+
+
+
+
+/*aventages! + creer form*/
+.info{
+    background-color: #F5F5F5;
+    box-sizing:border-box;
+    display: flex;
+    flex-wrap: wrap;
+    width: 100vw;
+
+    justify-content:center;
+    align-items: center;
+    padding: 60px;
+    gap:80px;
+}
+
+.info div{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 700px;
+    max-width: 100%;
+}
+
+.info img{
+    width:clamp(200px,60vw,750px) ;
+    max-width: 90%;
+    object-fit: contain; 
+    margin: clamp(5px,2vh,10px);
+}
+
+.info div h2{
+    padding: 0;
+    padding-top: 10px;
+    margin: 0;
+    font-weight: 900;
+    line-height: 50px;
+    font-size: 50px;
+    padding-bottom: 20px;
+}
+
+.list{
+    display: flex;   
+    flex-direction: column;
+    padding-bottom: 40px;
+
+}
+
+.list div{
+    display: flex;
+    flex-direction: row;
+    align-items: start;
+}
+
+.list p{
+    font-size: clamp(20px,2vw,24px);
+    margin: 0%;
+    max-width: none;
+}
+
+.list img{
+    height:clamp(28px,5vw,34px);
+    width: clamp(28px,2vw,34px);
+    padding-right: clamp(10px,2vw,45px);
+    margin: 0%;
+}
+
+#alternateTitle{
+    display:none;
+}
+
+
+
+/*A propos*/
+#propos{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    width: 100vw;
+}
+
+#textPropo{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    
+    width: 50vw;
+    box-sizing: border-box;
+    padding: 4%;
+    background-color: #F5F5F5;
+}
+
+#textPropo h2{
+    font-size: clamp(2.1em,4vw,2.4em);
+    font-weight: 900;
+    padding: 20px 0;
+}
+
+#textPropo p{
+    font-size: 1.2em;
+    width: 90%;
+    line-height: 30px;
+}
+
+#imgPropo{
+    width: 50vw;
+    background-color: #152237;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+#imgPropo img{
+    width: clamp(250px, 50vw ,500px);
+}
+
+
+
+
+/*Nous contacter*/
+#contact{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#contact span{
+    background-color: #44DD8A;
+    height: 1px;
+    width: 400px;
+    margin-bottom: 20px;
+}
+
+#contact h2{
+    font-weight: 900;
+    font-size: 40px;
+}
+
+#contact form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 50px;
+}
+
+#contact form button{
+    margin-top: 20px;
+    margin-bottom: 80px;
+    min-height: 45px;
+    font-size: 15px;
+    padding: 0 150px;
+}
+
+#nameMail{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap:clamp(20px,18vw,120px);
+}
+
+#nameMail input{
+    border: none;
+    padding: 12px;
+    margin: 10px;
+    width: 650px;
+    margin-top: 30px;
+    box-sizing: border-box;
+}
+
+textarea{
+    border:none ;
+    padding: 18px;
+    margin:10px;
+    width: 1440px;
+    height: 250px;
+    box-sizing: border-box;
+}
+
+input, textarea{
+    color:white;
+    font-family: Montserrat;
+    font-size: 1em;
+    
+}
+
+
+textarea::placeholder, #nameMail input::placeholder{
+    color: white;
+    font-family: Montserrat;
+    font-size: 1.2em;
+}
+
+
+
+/*Separator*/
+#separator{
+    height: 25px;
+    width: 100vw;
+    background-color: #44DD8A;
+}
+
+
+/*séparateur footer*/
+footer span{
+    height: 1px;
+    width: 82vw;
+    background-color: #44DD8A;
+    margin:20px 0px;
+    padding: 0;
+}
+
+/*Footer*/
+footer{
+    display:flex;
+    width: 100vw;
+    flex-direction: column;
+    box-sizing: border-box;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    background-color: #152237;
+    color: white;
+    padding: 50px;
+    padding-bottom: 15vh;
+}
+
+#partOfFoot1{
+    width: 85%;
+    box-sizing: border-box;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    align-items: center;
+    justify-items:center;
+}
+
+#partOfFoot1 div:first-child { 
+    justify-self: start; 
+        cursor: pointer;
+}
+
+#partOfFoot1 div:last-child  { 
+    justify-self: end; 
+} 
+
+#partOfFoot2{
+    width: 85%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#logofooter{
+    height: 100px;
+    margin-bottom: 30px;
+}
+
+/*Footer Mentions + Coordonnées */
+.footerInfos{
+    display: flex;
+    height: 15vw;
+    flex-direction: row;
+    box-sizing: border-box;
+    gap: 50px;
+    align-items: flex-end;
+    padding-bottom: 20px;
+}
+
+.footerInfos div{
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    height: 180px;
+    align-items:self-start;
+}
+
+.footerInfos div h3{
+    margin: 0;
+    margin-bottom: 10px;
+}
+
+.footerInfos ul{
+    padding-left: 0;
+    margin:0;
+}
+
+.footerInfos li{
+    list-style: none;
+    display: flex;
+    justify-content: flex-start;
+    flex-direction: row;
+    align-items:flex-start;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+#adresse{
+    line-height: 30px;
+}
+
+.footerInfos div ul li img{
+    height:24px;
+    padding: 0;
+    margin: 0;
+    margin-right: 20px;
+}
+
+.footerInfos p{
+    margin: 0;
+}
+
+/*buttons footer*/
+#buttonFooter{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+
+/*Suivez nous + lien réseaux*/
+#reseaux{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+    
+}
+
+#reseaux img{
+    cursor: pointer;
+}
+
+
+
+
+
+
+
+
+
+
+
+/*Tablette*/
+@media (width <= 1250px){
+    /*Nav*/
+    #logoFenetre a, nav form, nav #buttons{
+        display: none;
+    }
+    
+    nav{
+        display: flex;
+        justify-content: space-around;
+    }
+
+    nav #burburgur{
+    display: flex;
+    } 
+    
+    /*header*/
+
+    header p{
+        margin-top: 30px;
+    }
+
+    /*formation*/
+
+    .form{
+        padding: 0;
+    }
+
+    .form h2{
+        text-align: center;
+        margin-top: 30px;
+        margin-bottom: 0;
+        padding: 10px;
+    }
+
+    .cardContain, .cardContainer{
+        justify-content: center;
+    }
+    .cardContain{
+        flex-direction: column;
+    }
+
+    /*avis*/
+
+    #avis{
+        height: auto;
+        margin-bottom: 3vh;
+    }
+
+    .card{    
+        align-items: center;
+    }
+
+    .card p{
+
+        width: 720px;
+    }
+
+    /*aventages + créer*/
+
+    .info div h2{
+        text-align: center;
+    }
+
+
+    .part{
+        min-width: 85vw;
+    }
+
+    .list p{
+        max-width: 80vw;
+    }
+
+    #alternateTitle{
+        display: block;
+        font-weight: 900;
+        font-size: 50px;
+        text-align: center;
+        margin: 0;
+        padding: 0;
+    }
+
+    #initialTitle{
+        display: none;
+    }
+
+    /*a propos*/
+    #textPropo, #imgPropo{
+        width: 100vw;
+        align-items: center;
+    }
+
+    #imgPropo{
+        height: 40vh;
+        margin: 0;
+        padding: 0;
+    }
+
+    #textPropo h2{
+        text-align: center;
+        margin: 0;
+        margin-top: 15px;
+    }
+
+    /*contacter*/
+    #contact span{
+        display: none;
+    }
+
+    #contact form{
+        gap:25px;
+        width: 100vw;
+    }
+
+    #contact h2{
+        text-align: center;
+        padding: 0 10px;
+    }
+
+    #nameMail{
+        gap:25px;
+        margin: 0;
+    }
+
+    #nameMail input{
+        width: 85vw;
+        margin: 0;
+    }
+    #contact form button{
+    width: 85%;
+    }
+
+    #contact form textarea{
+        width:85vw;
+    }
+
+    /*footer*/
+
+    footer{
+        padding-bottom:5vh;
+    }
+    
+    #partOfFoot1{
+        display: flex;
+        flex-direction: column;
+        flex-wrap: wrap;
+    }
+
+    .footerInfos{
+        flex-direction: column;
+        gap:5px;
+        height: auto;
+    }
+
+    .footerInfos div {
+        align-items: center;
+    }
+    
+    .footerInfos div:first-of-type ul li{
+        display: flex;
+        justify-content: center;
+    }
+
+    footer span, #partOfFoot2, #buttonFooter{
+        display:none;
+    }
+}
+
+
+
+
+
+
+div{
+    display: flex;
+}
+
+a{
+    color: inherit;
+    text-decoration: none;
+}
+
+button{
+    font-family: Montserrat;
+    font-size:16px;
+    font-weight: 500;
+    border:none;
+    border-radius: 8px;
+    height: 45px;
+    padding-left: 30px;
+    padding-right: 30px;
+    transition: transform 0.2s ease;
+}
+
+button:hover{
+    transform: translateY(-0.25em);
+    box-shadow: 0 0 0.5em 0em white;
+    cursor: pointer;
+}
+
+#gradient:hover{
+    box-shadow: 0 0 0.5em 0em #129fc6;
+} 
+
+button.backgroundBleufoncé:hover{
+    box-shadow:0 0 0.5em 0em #152237 ;
+}
+
+button.backgroundCyan:hover{
+        box-shadow:0 0 0.5em 0em #44dd8a ;
+
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.05);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+
+svg{
+    height: 24px;
+}
+
+.hidden{
+    display: none;
+}
+
+.texteNoir{
+    color: #000000;
+}
+
+.texteBlanc{
+    color:white;
+}
+
+.backgroundCyan{
+    background-color: #44dd8a;
+}
+.backgroundBleufoncé{
+    background-color: #152237;
+}
+
+.gradient{
+    background: linear-gradient(45deg,#44DD8A, #15B7E2);
+}
+
+.barré{
+    text-decoration: line-through;
+}
