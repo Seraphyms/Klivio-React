@@ -10,7 +10,7 @@ body{
     margin: 0;
     font-family:Montserrat;
     overflow-x: hidden;
-    color:#152237;
+    color:#3e3b45;
 }
 
 
@@ -101,7 +101,7 @@ nav form img{
     padding: 10px;
     flex-direction: column;
     align-items:center;
-    background-color:#152237;
+    background-color:#3e3b45;
     border: solid 2px #ffffff;
     border-radius: 8px;
     z-index: 10;
@@ -183,7 +183,7 @@ header::before{
     position: absolute;
     inset:0;
     z-index:1;
-    background: linear-gradient(94.01deg, rgba(68, 221, 138, 0.8) 3.11%, rgba(21, 183, 226, 0.8) 98.45%);
+    background: linear-gradient(94.01deg, rgb(192, 160, 216, 0.8) 3.11%, rgb(132, 108, 153, 0.8) 98.45%);
 }
 
 header h1{
@@ -191,7 +191,7 @@ header h1{
     z-index: 1;
     font-size:clamp(35px,3vw, 56px);
     font-weight: 800;
-    color: #152237;
+    color: #3e3b45;
 }
 
 header p{
@@ -238,7 +238,7 @@ header button{
     display:flex;
     flex-wrap: wrap;
     justify-content: space-between;
-    color: #152237;
+    color: #3e3b45;
     margin: 0;
 }
 
@@ -486,7 +486,7 @@ article{
 
 #imgPropo{
     width: 50vw;
-    background-color: #152237;
+    background-color: #3e3b45;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -510,7 +510,7 @@ article{
 }
 
 #contact span{
-    background-color: #44DD8A;
+    background-color: #c0a0d8;
     height: 1px;
     width: 400px;
     margin-bottom: 20px;
@@ -582,7 +582,7 @@ textarea::placeholder, #nameMail input::placeholder{
 #separator{
     height: 25px;
     width: 100vw;
-    background-color: #44DD8A;
+    background-color: #c0a0d8;
 }
 
 
@@ -590,7 +590,7 @@ textarea::placeholder, #nameMail input::placeholder{
 footer span{
     height: 1px;
     width: 82vw;
-    background-color: #44DD8A;
+    background-color: #c0a0d8;
     margin:20px 0px;
     padding: 0;
 }
@@ -604,7 +604,7 @@ footer{
     flex-wrap: wrap;
     justify-content: center;
     align-items: center;
-    background-color: #152237;
+    background-color: #3e3b45;
     color: white;
     padding: 50px;
     padding-bottom: 15vh;
@@ -929,15 +929,15 @@ button:hover{
 }
 
 #gradient:hover{
-    box-shadow: 0 0 0.5em 0em #129fc6;
+    box-shadow: 0 0 0.5em 0em #846c99;
 } 
 
 button.backgroundBleufoncé:hover{
-    box-shadow:0 0 0.5em 0em #152237 ;
+    box-shadow:0 0 0.5em 0em #3e3b45 ;
 }
 
 button.backgroundCyan:hover{
-        box-shadow:0 0 0.5em 0em #44dd8a ;
+        box-shadow:0 0 0.5em 0em #c0a0d8 ;
 
 }
 
@@ -970,15 +970,23 @@ svg{
     color:white;
 }
 
-.backgroundCyan{
-    background-color: #44dd8a;
+.texteFoncé{
+    color:#3e3b45
 }
-.backgroundBleufoncé{
-    background-color: #152237;
+
+.backgroundMauve{
+    background-color: #c0a0d8;
+}
+.backgroundGrisFonce{
+    background-color: #3e3b45;
+}
+
+.backgroundWhity{
+    background-color: #e9d7ec;
 }
 
 .gradient{
-    background: linear-gradient(45deg,#44DD8A, #15B7E2);
+    background: linear-gradient(45deg,#c0a0d8, #846c99);
 }
 
 .barré{

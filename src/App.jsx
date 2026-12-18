@@ -1,7 +1,6 @@
-import Nav from './Components/Nav';
+import Nav from './Nav';
 import Header from './Components/Header';
-import Form1 from './Components/Form1';
-import Form2 from './Components/Form2';
+import Formations from './Components/Forms';
 import Avis from './Header';
 import Avantages from './Header';
 import Création from './Header';
@@ -15,8 +14,7 @@ export default function App() {
         <div>
             <Nav />
             <Header />
-            <Form1 />
-            <Form2 />
+            <Formations />
             <Avis />
             <Avantages />
             <Création />
